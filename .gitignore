@@ -10,7 +10,10 @@ dist/
 downloads/
 eggs/
 .eggs/
-lib/
+# Python lib directories (exclude Flutter's lib/)
+**/venv/lib/
+**/env/lib/
+**/.venv/lib/
 lib64/
 parts/
 sdist/
